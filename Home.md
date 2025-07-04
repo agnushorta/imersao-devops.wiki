@@ -6,7 +6,7 @@ In this guide, we'll document the complete journey of migrating a FastAPI API fr
 
 This series of posts will cover:
 
-*   **Part 1: [[blog-part-1-database-migration.md|The Database Migration]]:** The core steps of switching the database from SQLite to a containerized PostgreSQL instance.
+*   **Part 1: [[The Database Migration|blog-part-1-database-migration.md]]:** The core steps of switching the database from SQLite to a containerized PostgreSQL instance.
 *   **Part 2: Dockerization and Optimization:** How we built and optimized the Docker image for our API using multi-stage builds.
 *   **Part 3: Code Quality and Refactoring:** Improving the application's codebase by applying the DRY principle.
 *   **Part 4: Production-Ready Logging:** Implementing a robust, structured logging system with dynamic levels and request tracing.
